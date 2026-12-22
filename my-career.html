@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Career | VerPage</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/bootstrap.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <style>
+    :root{--career-ink:#202124;--career-muted:#73777d;--career-line:#e4e6e8;--career-blue:#0a66c2;--career-bg:#f3f2ef;--career-card:#fff}
+    body{background:var(--career-bg);color:var(--career-ink);font-family:'Open Sans',sans-serif}
+    .career-page{min-height:100vh;padding:42px 16px 90px}
+    .career-shell{max-width:1000px;margin:auto}
+    .career-hero{background:linear-gradient(120deg,#171717,#3a2925);color:#fff;border-radius:18px;padding:42px 38px;margin-bottom:24px;position:relative;overflow:hidden}
+    .career-hero:after{content:"VERMILION";position:absolute;right:-12px;bottom:-45px;font:700 clamp(70px,14vw,150px) Poppins,sans-serif;color:rgba(255,255,255,.055);letter-spacing:5px}
+    .career-kicker{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#d4b6a6;font-weight:700}
+    .career-hero h1{font:700 clamp(34px,5vw,54px) Poppins,sans-serif;margin:10px 0}
+    .career-hero p{max-width:600px;color:#dedede;margin:0;line-height:1.8}
+    .career-layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:20px;align-items:start}
+    .career-card,.career-aside{background:var(--career-card);border:1px solid var(--career-line);border-radius:14px}
+    .career-card{padding:26px 28px;margin-bottom:16px}
+    .career-section-title{font:600 20px Poppins,sans-serif;margin:0 0 6px}
+    .career-section-sub{font-size:13px;color:var(--career-muted);margin:0 0 22px}
+    .career-entry{display:grid;grid-template-columns:58px minmax(0,1fr);gap:17px;padding:24px 0;border-top:1px solid var(--career-line)}
+    .career-entry:first-of-type{border-top:0;padding-top:8px}
+    .career-logo{width:54px;height:54px;border-radius:12px;background:#f1f3f5;display:grid;place-items:center;color:#555;font-size:22px;border:1px solid #e8eaed}
+    .career-entry h3{font:600 17px Poppins,sans-serif;margin:0 0 4px}
+    .career-company{font-size:14px;font-weight:600;margin-bottom:4px}
+    .career-meta{font-size:12px;color:var(--career-muted);line-height:1.7}
+    .career-description{font-size:13px;line-height:1.8;margin:14px 0 10px;color:#42464b}
+    .career-label{font-size:11px;text-transform:uppercase;letter-spacing:1.2px;font-weight:700;color:#6b7075;margin:17px 0 8px}
+    .career-duties{padding-left:18px;margin:0;color:#42464b;font-size:13px;line-height:1.85}
+    .career-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+    .career-tag{font-size:11px;border:1px solid #e2e5e8;border-radius:20px;padding:5px 10px;color:#565b60;background:#fafafa}
+    .career-media{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+    .career-media-item{min-height:94px;border:1px dashed #c9cdd1;border-radius:10px;background:#fafafa;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;color:#8a8f94;font-size:11px;line-height:1.5}
+    .career-media-item i{display:block;font-size:20px;margin-bottom:7px}
+    .career-portfolio{display:flex;gap:10px;align-items:center;border:1px solid var(--career-line);padding:12px;border-radius:10px;margin-top:8px}
+    .career-portfolio-icon{width:38px;height:38px;flex:0 0 38px;border-radius:9px;background:#f1f4f7;display:grid;place-items:center;color:var(--career-blue)}
+    .career-portfolio strong{display:block;font-size:12px}
+    .career-portfolio small{color:var(--career-muted);font-size:11px}
+    .career-aside{padding:22px;position:sticky;top:22px}
+    .career-aside h3{font:600 15px Poppins,sans-serif;margin:0 0 14px}
+    .career-stat{padding:12px 0;border-top:1px solid var(--career-line)}
+    .career-stat:first-of-type{border-top:0}
+    .career-stat strong{display:block;font:600 22px Poppins,sans-serif}
+    .career-stat span{font-size:12px;color:var(--career-muted)}
+    .career-note{font-size:11px;line-height:1.7;color:var(--career-muted);margin-top:15px}
+    .career-back{display:inline-flex;gap:8px;align-items:center;color:var(--career-blue);font-size:13px;font-weight:600;margin-bottom:18px}
+    @media(max-width:767px){.career-layout{grid-template-columns:1fr}.career-aside{position:static;order:-1}.career-hero{padding:32px 24px}.career-card{padding:22px 18px}.career-entry{grid-template-columns:45px minmax(0,1fr);gap:12px}.career-logo{width:43px;height:43px;font-size:18px}.career-media{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  </style>
+</head>
+<body>
+  <header class="header_section" style="background:#171717">
+    <div class="container-fluid">
+      <nav class="navbar navbar-expand-lg custom_nav-container pt-3">
+        <a class="navbar-brand" href="index.html"><span>VerPage</span></a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#careerNav" aria-controls="careerNav" aria-expanded="false" aria-label="Buka navigasi"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="careerNav">
+          <div class="d-flex ml-auto flex-column flex-lg-row align-items-center">
+            <ul class="navbar-nav">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+              <li class="nav-item active"><a class="nav-link" href="my-career.html">My Career</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Showcase</a></li>
+              <li class="nav-item">
+                  <a class="nav-link" href="linksaver.html">Link Saver</a>
+                </li>
+            </ul>
+            <div class="user_option">
+                <a href="">
+                  <img src="images/user.png" alt="">
+                </a>
+                <form class="form-inline my-2 my-lg-0 ml-0 ml-lg-4 mb-3 mb-lg-0">
+                  <button class="btn  my-2 my-sm-0 nav_search-btn" type="submit"></button>
+                </form>
+              </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="career-page">
+    <div class="career-shell">
+      <a class="career-back" href="index.html"><i class="fa-solid fa-arrow-left"></i> Kembali ke Home</a>
+      <section class="career-hero">
+        <div class="career-kicker">Professional Journey</div>
+        <h1>My Career</h1>
+        <p>Perjalanan pengalaman kerja, tanggung jawab, keterampilan, dan hal-hal yang telah saya pelajari di setiap tempat kerja.</p>
+      </section>
+
+      <div class="career-layout">
+        <section class="career-card">
+          <h2 class="career-section-title">Pengalaman Kerja</h2>
+          <p class="career-section-sub">Daftar pengalaman profesional dan tanggung jawab di setiap posisi.</p>
+
+          <article class="career-entry">
+            <div class="career-logo"><i class="fa-solid fa-mug-hot"></i></div>
+            <div>
+              <h3>Staff F&amp;B</h3>
+              <div class="career-company">Mixue · Mixue Kopo Margahayu</div>
+              <div class="career-meta">Bandung, Jawa Barat · 10 bulan · Periode kerja: tambahkan tanggal</div>
+              <p class="career-description">Pengalaman bekerja di bidang food and beverage dengan aktivitas pelayanan pelanggan dan operasional outlet.</p>
+              <div class="career-label">Posisi &amp; Jobdesk</div>
+              <ul class="career-duties">
+                <li>Melayani pelanggan dan membantu proses pemesanan.</li>
+                <li>Menyiapkan produk sesuai standar operasional outlet.</li>
+                <li>Menjaga kebersihan area kerja serta kerapian perlengkapan.</li>
+                <li>Mendukung kerja sama tim selama operasional berlangsung.</li>
+              </ul>
+              <div class="career-tags"><span class="career-tag">Customer Service</span><span class="career-tag">Teamwork</span><span class="career-tag">F&amp;B Operations</span></div>
+              <div class="career-label">Dokumentasi saat Bekerja</div>
+              <div class="career-media">
+                <div class="career-media-item"><div><i class="fa-regular fa-image"></i>Tambahkan foto<br>di outlet</div></div>
+                <div class="career-media-item"><div><i class="fa-regular fa-image"></i>Tambahkan foto<br>aktivitas kerja</div></div>
+                <div class="career-media-item"><div><i class="fa-solid fa-plus"></i>Dokumentasi<br>lainnya</div></div>
+              </div>
+              <div class="career-label">Hasil untuk Portofolio</div>
+              <div class="career-portfolio"><div class="career-portfolio-icon"><i class="fa-regular fa-folder-open"></i></div><div><strong>Belum ada hasil portofolio yang ditambahkan</strong><small>Tambahkan pencapaian atau dokumentasi proyek jika tersedia.</small></div></div>
+            </div>
+          </article>
+
+          <article class="career-entry">
+            <div class="career-logo"><i class="fa-solid fa-pen-ruler"></i></div>
+            <div>
+              <h3>Graphic Designer</h3>
+              <div class="career-company">Slide Factory</div>
+              <div class="career-meta">Lokasi: tambahkan lokasi · 5 bulan · Periode kerja: tambahkan tanggal</div>
+              <p class="career-description">Pengalaman di bidang desain grafis dan pengembangan materi visual sesuai kebutuhan pekerjaan atau brief.</p>
+              <div class="career-label">Posisi &amp; Jobdesk</div>
+              <ul class="career-duties">
+                <li>Mengolah brief menjadi konsep dan materi desain visual.</li>
+                <li>Membuat serta menyesuaikan layout, tipografi, dan elemen grafis.</li>
+                <li>Melakukan revisi desain berdasarkan masukan dan kebutuhan proyek.</li>
+                <li>Menyiapkan hasil desain untuk kebutuhan digital atau presentasi.</li>
+              </ul>
+              <div class="career-tags"><span class="career-tag">Graphic Design</span><span class="career-tag">Visual Communication</span><span class="career-tag">Layout</span></div>
+              <div class="career-label">Dokumentasi saat Bekerja</div>
+              <div class="career-media">
+                <div class="career-media-item"><div><i class="fa-regular fa-image"></i>Tambahkan foto<br>proses desain</div></div>
+                <div class="career-media-item"><div><i class="fa-regular fa-image"></i>Tambahkan foto<br>lingkungan kerja</div></div>
+                <div class="career-media-item"><div><i class="fa-solid fa-plus"></i>Dokumentasi<br>lainnya</div></div>
+              </div>
+              <div class="career-label">Hasil untuk Portofolio</div>
+              <div class="career-portfolio"><div class="career-portfolio-icon"><i class="fa-solid fa-images"></i></div><div><strong>Tambahkan karya desain pilihan</strong><small>Masukkan gambar atau tautan hasil desain yang boleh dipublikasikan.</small></div></div>
+            </div>
+          </article>
+
+          <article class="career-entry">
+            <div class="career-logo"><i class="fa-solid fa-store"></i></div>
+            <div>
+              <h3>Retail Customer Service</h3>
+              <div class="career-company">Circle K</div>
+              <div class="career-meta">Lokasi: tambahkan lokasi · 6 bulan · Periode kerja: tambahkan tanggal</div>
+              <p class="career-description">Pengalaman di lingkungan retail dengan fokus pada pelayanan pelanggan dan dukungan kegiatan operasional toko.</p>
+              <div class="career-label">Posisi &amp; Jobdesk</div>
+              <ul class="career-duties">
+                <li>Membantu pelanggan selama berbelanja dan memberikan informasi produk.</li>
+                <li>Mendukung proses transaksi serta pelayanan di area kasir.</li>
+                <li>Menata produk dan menjaga kerapian area penjualan.</li>
+                <li>Membantu pengecekan stok dan kebutuhan operasional toko.</li>
+              </ul>
+              <div class="career-tags"><span class="career-tag">Retail</span><span class="career-tag">Customer Handling</span><span class="career-tag">Cashier Support</span></div>
+              <div class="career-label">Dokumentasi saat Bekerja</div>
+              <div class="career-media">
+                <div class="career-media-item"><div><i class="fa-regular fa-image"></i>Tambahkan foto<br>di toko</div></div>
+                <div class="career-media-item"><div><i class="fa-regular fa-image"></i>Tambahkan foto<br>aktivitas kerja</div></div>
+                <div class="career-media-item"><div><i class="fa-solid fa-plus"></i>Dokumentasi<br>lainnya</div></div>
+              </div>
+              <div class="career-label">Hasil untuk Portofolio</div>
+              <div class="career-portfolio"><div class="career-portfolio-icon"><i class="fa-regular fa-folder-open"></i></div><div><strong>Opsional</strong><small>Tambahkan pencapaian kerja yang dapat dibagikan, jika ada.</small></div></div>
+            </div>
+          </article>
+
+          <article class="career-entry">
+            <div class="career-logo"><i class="fa-solid fa-clipboard-list"></i></div>
+            <div>
+              <h3>Admin Toko</h3>
+              <div class="career-company">FigurTerus</div>
+              <div class="career-meta">Lokasi: tambahkan lokasi · 6 bulan · Periode kerja: tambahkan tanggal</div>
+              <p class="career-description">Pengalaman administrasi toko dengan dukungan pencatatan dan pengelolaan kebutuhan operasional harian.</p>
+              <div class="career-label">Posisi &amp; Jobdesk</div>
+              <ul class="career-duties">
+                <li>Membantu pencatatan dan pembaruan data administrasi toko.</li>
+                <li>Mengelola serta merapikan dokumen dan informasi operasional.</li>
+                <li>Mendukung pengecekan data barang atau stok sesuai kebutuhan.</li>
+                <li>Berkoordinasi dengan tim untuk membantu kelancaran operasional.</li>
+              </ul>
+              <div class="career-tags"><span class="career-tag">Administration</span><span class="career-tag">Data Entry</span><span class="career-tag">Store Operations</span></div>
+              <div class="career-label">Dokumentasi saat Bekerja</div>
+              <div class="career-media">
+                <div class="career-media-item"><div><i class="fa-regular fa-image"></i>Tambahkan foto<br>aktivitas administrasi</div></div>
+                <div class="career-media-item"><div><i class="fa-regular fa-image"></i>Tambahkan foto<br>lingkungan kerja</div></div>
+                <div class="career-media-item"><div><i class="fa-solid fa-plus"></i>Dokumentasi<br>lainnya</div></div>
+              </div>
+              <div class="career-label">Hasil untuk Portofolio</div>
+              <div class="career-portfolio"><div class="career-portfolio-icon"><i class="fa-regular fa-folder-open"></i></div><div><strong>Opsional</strong><small>Tambahkan contoh template atau sistem administrasi non-rahasia, jika ada.</small></div></div>
+            </div>
+          </article>
+
+          <article class="career-entry">
+            <div class="career-logo"><i class="fa-solid fa-pen-ruler"></i></div>
+            <div>
+              <h3>UI/UX Designer</h3>
+              <div class="career-company">PT. KAI Record Center</div>
+              <div class="career-meta">Lokasi: Jl Ibrahim Adjie No. 92 · 1 bulan · Periode kerja: 30 November - 30 Desember 2026</div>
+              <p class="career-description">Pengalaman Membuat dan merancang ulang tampilan website "Rail Document System" (RDS).</p>
+              <div class="career-label">Posisi &amp; Jobdesk</div>
+              <ul class="career-duties">
+                <li>Merancang flow kebutuhan pengguna & Merancang desain baru.</li>
+                <li>Mengaplikasikan tampilan desain baru untuk semua halaman pada website.</li>
+                <li>Memastikan tidak ada kekurangan dan bug apapun hingga status "Approval".</li>
+                <li>Mengirim hasil "Approval" kepada tim IT untuk di buat website.</li>
+              </ul>
+              <div class="career-tags"><span class="career-tag">UI Design</span><span class="career-tag">UX Design</span><span class="career-tag">Store Operations</span></div>
+              <div class="career-label">Dokumentasi saat Bekerja</div>
+              <div class="career-media">
+                <div class="career-media-item"><div><i class="fa-regular fa-image"></i>Tambahkan foto<br>aktivitas desain</div></div>
+                <div class="career-media-item"><div><i class="fa-regular fa-image"></i>Tambahkan foto<br>lingkungan kerja</div></div>
+                <div class="career-media-item"><div><i class="fa-solid fa-plus"></i>Dokumentasi<br>lainnya</div></div>
+              </div>
+              <div class="career-label">Hasil untuk Portofolio</div>
+              <div class="career-portfolio"><div class="career-portfolio-icon"><i class="fa-regular fa-folder-open"></i></div><div><strong>Opsional</strong><small>Tambahkan contoh template atau sistem administrasi non-rahasia, jika ada.</small></div></div>
+            </div>
+          </article>
+        </section>
+
+        <aside class="career-aside">
+          <h3>Career Overview</h3>
+          <div class="career-stat"><strong>5</strong><span>Pengalaman kerja Utama</span></div>
+          <div class="career-stat"><strong>3</strong><span>Pengalaman kerja Sampingan</span></div>
+          <div class="career-stat"><strong>28 bulan</strong><span>Total durasi pengalaman berdasarkan data yang tersedia</span></div>
+          <div class="career-stat"><strong>4 bidang Utama</strong><span>F&amp;B, desain grafis, retail, dan administrasi</span></div>
+          <p class="career-note">Catatan: uraian jobdesk di halaman ini merupakan draft berdasarkan nama posisi. Periksa dan sesuaikan dengan tugas yang benar-benar kamu kerjakan. Lengkapi lokasi, periode kerja, dokumentasi, dan hasil portofolio sebelum dipublikasikan.</p>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <script src="js/bootstrap.js"></script>
+</body>
+</html>

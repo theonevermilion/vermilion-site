@@ -1,0 +1,1417 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <!-- Basic -->
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <!-- Mobile Metas -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <!-- Site Metas -->
+  <meta name="keywords" content="" />
+  <meta name="description" content="" />
+  <meta name="author" content="" />
+
+  <title>VerPage</title>
+
+  <!-- slider stylesheet -->
+  <!-- slider stylesheet -->
+  <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+
+  <!-- bootstrap core css -->
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+
+  <!-- fonts style -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,700|Poppins:400,700&display=swap" rel="stylesheet">
+  <!-- Custom styles for this template -->
+  <link href="css/style.css" rel="stylesheet" />
+  <!-- responsive style -->
+  <link href="css/responsive.css" rel="stylesheet" />
+  <style id="home-current-career-style">
+  .home-career-section{padding:72px 0;background:#ffffff}
+  .home-career-card{max-width:900px;margin:28px auto 0;background:#fff;border:1px solid #e4e6e8;border-radius:16px;padding:26px 30px;box-shadow:0 12px 34px rgba(0,0,0,.055);display:grid;grid-template-columns:58px minmax(0,1fr);gap:18px;position:relative}
+  .home-career-icon{width:56px;height:56px;border-radius:13px;background:#f1f3f5;display:grid;place-items:center;color:#30343a;font-size:23px}
+  .home-career-status{display:inline-flex;align-items:center;gap:7px;font-size:11px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:#18794e;background:#e9f6ef;padding:6px 10px;border-radius:30px;margin-bottom:11px}
+  .home-career-status:before{content:"";width:7px;height:7px;border-radius:50%;background:#20a464}
+  .home-career-content h3{font-size:21px;font-weight:700;color:#202124;margin:0 0 5px}
+  .home-career-company{font-size:14px;font-weight:600;color:#34383d;margin-bottom:5px}
+  .home-career-meta{font-size:12px;color:#73777d;line-height:1.7}
+  .home-career-content p{font-size:13px;line-height:1.8;color:#555b61;margin:15px 0}
+  .home-career-tags{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 18px}
+  .home-career-tags span{font-size:11px;color:#555b61;border:1px solid #e3e6e8;background:#fafafa;border-radius:20px;padding:5px 10px}
+  .home-career-link{display:inline-flex;align-items:center;gap:8px;background:#202124;color:#fff!important;border-radius:7px;padding:10px 15px;font-size:12px;font-weight:600;text-decoration:none}
+  .home-career-link:hover{background:#444;color:#fff}
+  @media(max-width:575px){.home-career-section{padding:52px 0}.home-career-card{grid-template-columns:42px minmax(0,1fr);gap:12px;padding:20px 16px}.home-career-icon{width:42px;height:42px;font-size:18px}.home-career-content h3{font-size:18px}}
+</style>
+  <style>
+#ver-calendar{--cal-bg:#edf3f7;--cal-card:#fff;--cal-ink:#222a33;--cal-muted:#788491;--cal-accent:#557e9b;--cal-line:#e5ebef;--cal-decor:#d7e7f1;position:relative;isolation:isolate;overflow:hidden;padding:112px 0 118px;background:var(--cal-bg);color:var(--cal-ink);transition:background .4s}
+#ver-calendar::before,#ver-calendar::after{content:"";position:absolute;left:0;right:0;height:120px;z-index:1;pointer-events:none}
+/* #ver-calendar::before{top:0;height:190px;background:linear-gradient(to bottom,#180b09 0%,rgba(31,12,10,.88) 20%,rgba(39,15,12,.58) 48%,rgba(39,15,12,.22) 76%,transparent 100%)} */
+#ver-calendar::after{bottom:0;background:linear-gradient(to bottom,transparent 0%,rgba(255,255,255,.48) 48%,#fff 100%)}
+#ver-calendar .vcal-atmosphere{z-index:0}
+#ver-calendar .vcal-wrap{z-index:2}
+#ver-calendar[data-season="spring"]{--cal-bg:#f5f7f0;--cal-accent:#849b70;--cal-decor:#e4ecd9}
+#ver-calendar[data-season="summer"]{--cal-bg:#fbf7ec;--cal-accent:#bd9148;--cal-decor:#f3e6c7}
+#ver-calendar[data-season="fall"]{--cal-bg:#f7f0e9;--cal-accent:#a96843;--cal-decor:#ead8c8}
+#ver-calendar[data-event="christmas"]{--cal-bg:#f0f5f0;--cal-accent:#3f7958;--cal-decor:#d9e9dc}
+#ver-calendar[data-event="newyear"]{--cal-bg:#f1f1f8;--cal-accent:#746ca3;--cal-decor:#e1dff1}
+.vcal-atmosphere{position:absolute;inset:0;pointer-events:none;overflow:hidden;opacity:.72}
+.vcal-particle{position:absolute;top:-35px;animation:vcal-fall linear infinite;user-select:none}
+@keyframes vcal-fall{to{transform:translate3d(35px,115vh,0) rotate(240deg)}}
+.vcal-wrap{position:relative;z-index:1;max-width:1120px;margin:auto;padding:0 18px}
+.vcal-heading{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}
+.vcal-eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--cal-accent);font-weight:700}
+.vcal-heading h2{font-size:clamp(27px,4vw,40px);font-weight:700;margin:8px 0}
+.vcal-heading p{color:var(--cal-muted);margin:0}
+.vcal-season{font-size:13px;color:var(--cal-accent);background:var(--cal-decor);padding:9px 14px;border-radius:30px;white-space:nowrap}
+.vcal-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(280px,.85fr);gap:20px}
+.vcal-card{background:var(--cal-card);border:1px solid var(--cal-line);border-radius:18px;padding:22px;box-shadow:0 10px 30px rgba(30,40,50,.035)}
+.vcal-monthbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}
+.vcal-monthbar h3{font-size:20px;margin:0;font-weight:700}
+.vcal-nav{display:flex;gap:8px}
+.vcal-nav button{border:1px solid var(--cal-line);background:#fff;color:var(--cal-ink);border-radius:10px;padding:8px 12px;cursor:pointer}
+.vcal-week,.vcal-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:7px}
+.vcal-week span{text-align:center;color:var(--cal-muted);font-size:11px;padding:7px 0}
+.vcal-day{position:relative;min-height:65px;border:1px solid transparent;border-radius:11px;background:transparent;color:var(--cal-ink);cursor:pointer;text-align:center;padding:9px 2px;font-size:13px}
+.vcal-day:hover{background:var(--cal-bg);border-color:var(--cal-decor)}
+.vcal-day.muted{color:#c3c8ce}.vcal-day.today{border-color:var(--cal-accent);font-weight:700}
+.vcal-day.selected{background:var(--cal-accent);color:#fff}
+.vcal-day.has-event:after{content:"";position:absolute;width:5px;height:5px;border-radius:50%;background:var(--cal-accent);bottom:7px;left:calc(50% - 2px)}
+.vcal-day.selected.has-event:after{background:#fff}
+.vcal-side{display:flex;flex-direction:column;gap:14px}
+.vcal-date{font-size:12px;color:var(--cal-muted);margin-bottom:5px}
+.vcal-side h3{font-size:21px;margin:0 0 15px}
+.vcal-event{border-left:3px solid var(--cal-accent);padding:10px 0 10px 12px;margin:10px 0;background:linear-gradient(90deg,var(--cal-bg),transparent)}
+.vcal-event strong{display:block;font-size:14px}
+.vcal-event small{color:var(--cal-muted)}
+.vcal-event .vcal-kind{display:inline-block;font-size:10px;letter-spacing:1px;text-transform:uppercase;color:var(--cal-accent);margin-bottom:3px}
+.vcal-empty{font-size:13px;color:var(--cal-muted);padding:15px 0}
+.vcal-status{font-size:12px;color:var(--cal-muted);margin-top:12px;line-height:1.5}
+.vcal-season-art{font-size:25px;letter-spacing:5px;margin-bottom:10px}
+@media(max-width:767px){#ver-calendar{padding:82px 0 88px}.vcal-heading{align-items:start;flex-direction:column}.vcal-grid{grid-template-columns:1fr}.vcal-card{padding:16px}.vcal-day{min-height:51px}}
+</style>
+<style id="home-career-card-css">
+.home-career-section{padding:68px 0;background:#ffffff}.home-career-card{max-width:900px;margin:24px auto 0;padding:26px 30px;background:#fff;border:1px solid #e5e7e9;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.06);display:grid;grid-template-columns:58px 1fr;gap:18px}.home-career-icon{width:56px;height:56px;border-radius:14px;background:#f0ebff;color:#6846b8;display:grid;place-items:center}.home-career-icon svg{width:29px;height:29px}.home-career-status{display:inline-flex;align-items:center;gap:7px;border-radius:30px;padding:6px 10px;background:#f0ebff;color:#6846b8;font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:10px}.home-career-status:before{content:"";width:7px;height:7px;border-radius:50%;background:#8060d4}.home-career-card h3{font-size:21px;font-weight:700;margin:0 0 5px;color:#222}.home-career-meta{font-size:12px;color:#777}.home-career-card p{font-size:13px;line-height:1.8;color:#555;margin:13px 0}.home-career-tags{display:flex;flex-wrap:wrap;gap:7px;margin:13px 0 18px}.home-career-tags span{font-size:11px;border:1px solid #e4e1ed;border-radius:20px;padding:5px 10px;color:#5c526f;background:#fcfbff}.home-career-link{display:inline-block;background:#222;color:#fff!important;padding:10px 15px;border-radius:7px;font-size:12px;font-weight:600;text-decoration:none}.home-career-link:hover{background:#4b3b70;color:#fff}@media(max-width:575px){.home-career-section{padding:48px 0}.home-career-card{grid-template-columns:43px 1fr;padding:19px 16px;gap:12px}.home-career-icon{width:43px;height:43px}.home-career-card h3{font-size:18px}}
+</style>
+</head>
+
+<body>
+  <div class="hero_area">
+    <!-- header section strats -->
+    <header class="header_section">
+      <div class="container-fluid">
+        <nav class="navbar navbar-expand-lg custom_nav-container pt-3">
+          <a class="navbar-brand" href="index.html">
+            <span>
+              VerPage
+            </span>
+          </a>
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <div class="d-flex ml-auto flex-column flex-lg-row align-items-center">
+              <ul class="navbar-nav  ">
+                <li class="nav-item active">
+                  <a class="nav-link" href="index.html">Home <span class="sr-only">(current)</span></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="portfolio.html"> Portfolio </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="my-career.html"> My Career </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="contact.html">Showcase</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="linksaver.html">Link Saver</a>
+                </li>
+                <!-- <li class="nav-item">
+                  <a class="nav-link archive-nav-link" href="#" id="archiveToggle">Archive System</a>
+                </li> -->
+              </ul>
+              <div class="user_option">
+                <a href="">
+                  <img src="images/user.png" alt="">
+                </a>
+                <form class="form-inline my-2 my-lg-0 ml-0 ml-lg-4 mb-3 mb-lg-0">
+                  <button class="btn  my-2 my-sm-0 nav_search-btn" type="submit"></button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <!-- end header section -->
+    <!-- slider section -->
+    <section class=" slider_section position-relative">
+      <div class="container">
+        <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+          <ol class="carousel-indicators">
+            <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+            <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+            <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+          </ol>
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="row">
+                <div class="col">
+                  <div class="detail-box">
+                    <div>
+                      <h2>
+                        welcome to
+
+                      </h2>
+                      <h1>
+                        Vermilion Area
+                      </h1>
+                      <p>
+                        Graphic Designer
+                      </p>
+                      <div class="">
+                        <a href="">
+                          Contact us
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="row">
+                <div class="col">
+                  <div class="detail-box">
+                    <div>
+                      <h2>
+                        welcome to
+
+                      </h2>
+                      <h1>
+                        vermilion area
+                      </h1>
+                      <p>
+                        Web Developer
+                      </p>
+                      <div class="">
+                        <a href="">
+                          Contact us
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="row">
+                <div class="col">
+                  <div class="detail-box">
+                    <div>
+                      <h2>
+                        welcome to
+
+                      </h2>
+                      <h1>
+                        Vermilion area
+                      </h1>
+                      <p>
+                        Photographer
+                      </p>
+                      <div class="">
+                        <a href="">
+                          Contact us
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <!-- end slider section -->
+  </div>
+
+
+<!-- ARCHIVE SYSTEM OVERLAY -->
+<div id="archiveOverlay" class="archive-overlay"></div>
+
+<!-- ARCHIVE SYSTEM -->
+<!-- <aside id="archiveSystem" class="archive-system">
+
+    <div class="archive-header">
+        <div>
+            <span class="archive-label">-</span>
+            <h2>Archive System</h2>
+        </div>
+
+        <button id="archiveClose" class="archive-close">
+            &times;
+        </button>
+    </div>
+
+    <div class="archive-layout">
+
+        <nav class="archive-sidebar">
+
+            <button class="archive-menu active"
+                data-page="history">
+                History of Raffly
+            </button>
+
+            <button class="archive-menu"
+                data-page="role">
+                Role, Skills, & Achievement
+            </button>
+
+            <button class="archive-menu"
+                data-page="friends">
+                All Friend
+            </button>
+
+            <button class="archive-menu"
+                data-page="dies">
+                If Raffly Dies
+            </button>
+
+        </nav>
+
+        <main class="archive-content">
+
+            <section class="archive-page active" id="page-history">
+
+                <div class="archive-page-heading">
+                    <span>01 / PERSONAL HISTORY</span>
+                    <h2>History of Raffly</h2>
+                </div>
+
+                <div class="history-tabs">
+
+                    <button class="history-tab active"
+                        data-slide="0">
+                        Remember Who Raffly Is...
+                    </button>
+
+                    <button class="history-tab"
+                        data-slide="1">
+                        Family History
+                    </button>
+
+                    <button class="history-tab"
+                        data-slide="2">
+                        Last Love History
+                    </button>
+
+                    <button class="history-tab"
+                        data-slide="3">
+                        Education History
+                    </button>
+
+                </div>
+
+                <div class="history-slider">
+
+                    <div class="history-slide active">
+                        <h3>Remember Who Raffly Is...</h3>
+                        <div class="history-empty"></div>
+                    </div>
+
+                    <div class="history-slide">
+                        <h3>Family History</h3>
+                        <div class="history-empty"></div>
+                    </div>
+
+                    <div class="history-slide">
+                        <h3>Last Love History</h3>
+                        <div class="history-empty"></div>
+                    </div>
+
+                    <div class="history-slide">
+                        <h3>Education History</h3>
+                        <div class="history-empty"></div>
+                    </div>
+
+                </div>
+
+                <div class="history-controls">
+                    <button id="historyPrev">← Previous</button>
+                    <span id="historyCounter">01 / 04</span>
+                    <button id="historyNext">Next →</button>
+                </div>
+
+            </section>
+
+
+            <section class="archive-page" id="page-role">
+
+                <div class="archive-page-heading">
+                    <span>02 / PERSONAL DEVELOPMENT</span>
+                    <h2>Role, Skills, & Achievement</h2>
+                </div>
+
+                <div class="archive-table-wrapper">
+                    <table class="archive-table">
+                        <thead>
+                            <tr>
+                                <th>Name Role</th>
+                                <th>Name Skill</th>
+                                <th>How to get it</th>
+                                <th>Descriptions</th>
+                            </tr>
+                            <tr>
+                                <td>Hand Freestyle</td>
+                                <td>Rubic's Cube 3x3</td>
+                                <td>Learn from Youtube</td>
+                                <td>Useless Skill</td>
+                            </tr>
+                            <tr>
+                                <td>Hand Freestyle</td>
+                                <td>Butterfly Knife</td>
+                                <td>Learn from Youtube</td>
+                                <td>Useless Skill</td>
+                            </tr>
+                            <tr>
+                                <td>Hand Freestyle</td>
+                                <td>Pen Spinning</td>
+                                <td>Learn from Youtube</td>
+                                <td>Useless Skill</td>
+                            </tr>
+                            <tr>
+                                <td>Material Art's</td>
+                                <td>Taekwondoo</td>
+                                <td>Learn in School</td>
+                                <td>Basic Skill</td>
+                            </tr>
+                            <tr>
+                                <td>Tecnology</td>
+                                <td>Build a PC</td>
+                                <td>Learn from Youtube</td>
+                                <td>Basic Skill</td>
+                            </tr>
+                            <tr>
+                                <td>Technology</td>
+                                <td>Programming HTML, CSS, JS</td>
+                                <td>Learn from School</td>
+                                <td>Basic Skill</td>
+                            </tr>
+                            <tr>
+                                <td>Technology</td>
+                                <td>Graphic Desgin</td>
+                                <td>Learn from School & E-Course</td>
+                                <td>Basic Skill</td>
+                            </tr>
+                            <tr>
+                                <td>Technology</td>
+                                <td>Upgrade PC</td>
+                                <td>Learn from Youtube</td>
+                                <td>Basic Skill</td>
+                            </tr>
+                            <tr>
+                                <td>Technology</td>
+                                <td>Laravel</td>
+                                <td>Learn from School</td>
+                                <td>Basic Skill</td>
+                            </tr>
+                            <tr>
+                                <td>Technology</td>
+                                <td>UI/UX Desgin</td>
+                                <td>Learn from SchooL</td>
+                                <td>Basic Skill</td>
+                            </tr>
+                            <tr>
+                                <td>Technology</td>
+                                <td>Editing Video</td>
+                                <td>Learn from School & Youtube</td>
+                                <td>Basic Skill</td>
+                            </tr>
+                            <tr>
+                                <td>Technology</td>
+                                <td>FrontEnd</td>
+                                <td>Learn from E-Course</td>
+                                <td>Intermediate Skill</td>
+                            </tr>
+                            <tr>
+                                <td>Technology</td>
+                                <td>BackEnd</td>
+                                <td>Learn from E-Course</td>
+                                <td>Intermediate Skill</td>
+                            </tr>
+                            <tr>
+                                <td>Technology</td>
+                                <td>Microsoft Office</td>
+                                <td>Learn from School</td>
+                                <td>Basic Skill</td>
+                            </tr>
+                        </thead>
+                        <tbody id="roleTableBody"></tbody>
+                    </table>
+                </div>
+
+            </section>
+
+
+            <section class="archive-page" id="page-friends">
+
+                <div class="archive-page-heading">
+                    <span>03 / CONNECTIONS</span>
+                    <h2>All Friend</h2>
+                </div>
+
+                <div class="archive-table-wrapper">
+                    <table class="archive-table">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Age</th>
+                                <th>Gender</th>
+                                <th>Known Since</th>
+                            </tr>
+                        </thead>
+                        <tbody id="friendsTableBody"></tbody>
+                    </table>
+                </div>
+
+            </section>
+
+
+            <section class="archive-page" id="page-dies">
+
+                <div class="archive-page-heading">
+                    <span>04 / PERSONAL MESSAGES</span>
+                    <h2>If Raffly Dies</h2>
+                </div>
+
+                <div class="archive-table-wrapper">
+                    <table class="archive-table">
+                        <thead>
+                            <tr>
+                                <th>Message For</th>
+                                <th>Message</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Parents</td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td>TJW</td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td>DAKONS</td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td>K Class</td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td>Lintang</td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td>All Friend</td>
+                                <td></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</aside> -->
+
+
+
+<script>
+  // ================================
+// ARCHIVE SYSTEM CONTROLLER
+// ================================
+
+const archiveToggle = document.getElementById("archiveToggle");
+const archiveSystem = document.getElementById("archiveSystem");
+const archiveOverlay = document.getElementById("archiveOverlay");
+const archiveClose = document.getElementById("archiveClose");
+
+// Open Archive
+function openArchive() {
+    archiveSystem.classList.add("show");
+    archiveOverlay.classList.add("show");
+    document.body.style.overflow = "hidden";
+}
+
+// Close Archive
+function closeArchive() {
+    archiveSystem.classList.remove("show");
+    archiveOverlay.classList.remove("show");
+    document.body.style.overflow = "";
+}
+
+archiveToggle.addEventListener("click", function(e) {
+    e.preventDefault();
+    openArchive();
+});
+
+archiveClose.addEventListener("click", closeArchive);
+archiveOverlay.addEventListener("click", closeArchive);
+
+// ESC to close
+document.addEventListener("keydown", function(e) {
+    if (e.key === "Escape") {
+        closeArchive();
+    }
+});
+
+
+// ================================
+// LEFT NAVIGATION
+// ================================
+
+const archiveMenus = document.querySelectorAll(".archive-menu");
+const archivePages = document.querySelectorAll(".archive-page");
+
+archiveMenus.forEach(menu => {
+    menu.addEventListener("click", function() {
+
+        archiveMenus.forEach(item =>
+            item.classList.remove("active")
+        );
+
+        archivePages.forEach(page =>
+            page.classList.remove("active")
+        );
+
+        this.classList.add("active");
+
+        const target = document.getElementById(
+            "page-" + this.dataset.page
+        );
+
+        target.classList.add("active");
+
+    });
+});
+
+
+// ================================
+// HISTORY SLIDER
+// ================================
+
+const historyTabs = document.querySelectorAll(".history-tab");
+const historySlides = document.querySelectorAll(".history-slide");
+
+const historyCounter = document.getElementById("historyCounter");
+const historyPrev = document.getElementById("historyPrev");
+const historyNext = document.getElementById("historyNext");
+
+let currentSlide = 0;
+
+function showHistorySlide(index) {
+
+    currentSlide = (index + historySlides.length) % historySlides.length;
+
+    historyTabs.forEach((tab, i) => {
+        tab.classList.toggle("active", i === currentSlide);
+    });
+
+    historySlides.forEach((slide, i) => {
+        slide.classList.toggle("active", i === currentSlide);
+    });
+
+    historyCounter.textContent =
+        String(currentSlide + 1).padStart(2, "0") +
+        " / " +
+        String(historySlides.length).padStart(2, "0");
+}
+
+historyTabs.forEach((tab, index) => {
+    tab.addEventListener("click", () => {
+        showHistorySlide(index);
+    });
+});
+
+historyPrev.addEventListener("click", () => {
+    showHistorySlide(currentSlide - 1);
+});
+
+historyNext.addEventListener("click", () => {
+    showHistorySlide(currentSlide + 1);
+});
+</script>
+
+
+
+  <section id="ver-calendar" data-season="winter" data-event="">
+  <div class="vcal-atmosphere" id="vcal-atmosphere" aria-hidden="true"></div>
+  <div class="vcal-wrap">
+    <div class="vcal-heading">
+      <div><div class="vcal-eyebrow">Your time, thoughtfully arranged</div>
+        <h2>Calendar & Agenda <span id="vcal-decoration">❄</span></h2>
+        <p id="vcal-subtitle">A little space to plan your days.</p></div>
+      <div class="vcal-season" id="vcal-season-label">❄ Winter</div>
+    </div>
+    <div class="vcal-grid">
+      <div class="vcal-card">
+        <div class="vcal-monthbar"><h3 id="vcal-month-title">December 2026</h3>
+          <div class="vcal-nav"><button type="button" id="vcal-prev">‹</button><button type="button" id="vcal-today">Today</button><button type="button" id="vcal-next">›</button></div></div>
+        <div class="vcal-week"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+        <div class="vcal-days" id="vcal-days"></div>
+        <div class="vcal-status">Waktu mengikuti perangkatmu. Agenda tersimpan lokal di dalam file ini, tanpa API atau koneksi akun.</div>
+      </div>
+      <aside class="vcal-side">
+        <div class="vcal-card"><div class="vcal-date" id="vcal-selected-date"></div><h3>Agenda</h3>
+          <div id="vcal-agenda"></div>
+          <div class="vcal-status">Agenda bawaan Desember 2026. Pilih tanggal bertanda titik untuk melihat acara.</div></div>
+        <div class="vcal-card"><div class="vcal-eyebrow">Seasonal mood</div><div class="vcal-season-art" id="vcal-season-art">❄️ ✦ ❄️</div>
+          <h3 id="vcal-theme-title">Quiet winter days</h3><p id="vcal-theme-copy" style="font-size:13px;color:var(--cal-muted);margin:0"></p></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- do section -->
+
+  <section class="do_section layout_padding">
+    <div class="container">
+      <div class="heading_container">
+        <h2>
+          Social Media
+        </h2>
+        <p>
+          Contact Person (Vermilion)
+        </p>
+      </div>
+      <div class="do_container">
+          <div class="box arrow-start arrow_bg">
+          <div class="img-box">
+            <img src="images/ig.png" alt="" style="width: 74px; height: 74px;">
+          </div>
+          <div class="detail-box">
+            <h6>
+              <a href="https://www.instagram.com/vermiliondsgn.ai/">Instagram</a>
+            </h6>
+          </div>
+        </div>
+        <div class="box arrow-middle arrow_bg">
+          <div class="img-box">
+            <img src="images/behance.png" alt="" style="width: 74px; height: 74px;">
+          </div>
+          <div class="detail-box">
+            <h6>
+              <a href="https://www.behance.net/rafflyherdian1">Behance</a>
+            </h6>
+          </div>
+        </div>
+        <div class="box arrow-middle arrow_bg">
+          <div class="img-box">
+            <img src="images/pin.png"  alt="" style="width: 70px; height: 70px; margin-right: 4px;">
+          </div>
+          <div class="detail-box">
+            <h6>
+             <a href="https://pin.it/5xgPxq84L">Pinterest</a>
+            </h6>
+          </div>
+        </div>
+        <div class="box arrow-end arrow_bg">
+          <div class="img-box">
+            <img src="images/linkedid.png" alt="" style="width: 73px; height: 73px; margin-right: 2px;">
+          </div>
+          <div class="detail-box">
+            <h6>
+              <a href="https://www.linkedin.com/in/muhamad-raffly-herdiansyah-a606a7362?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">LinkedIn</a>
+            </h6>
+          </div>
+        </div>
+        <div class="box ">
+          <div class="img-box">
+            <img src="images/twit.png" alt="" style="width: 70px; height: 70px;">
+          </div>
+          <div class="detail-box">
+            <h6>
+              <a href="https://x.com/vermilionsama?t=Tz5TlzzPGZ6jAz2hEhTAEQ&s=08">Twiiter/X</a>
+            </h6>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+
+  <!-- <section class="do_section layout_padding">
+    <div class="container">
+      <div class="heading_container">
+        <h2>
+          What we do
+        </h2>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
+          magna
+        </p>
+      </div>
+      <div class="do_container">
+        <div class="box arrow-start arrow_bg">
+          <div class="img-box">
+            <img src="images/d-1.png" alt="">
+          </div>
+          <div class="detail-box">
+            <h6>
+              Poster Design
+            </h6>
+          </div>
+        </div>
+        <div class="box arrow-middle arrow_bg">
+          <div class="img-box">
+            <img src="images/d-2.png" alt="">
+          </div>
+          <div class="detail-box">
+            <h6>
+              UI/UX
+            </h6>
+          </div>
+        </div>
+        <div class="box arrow-middle arrow_bg">
+          <div class="img-box">
+            <img src="images/d-3.png" alt="">
+          </div>
+          <div class="detail-box">
+            <h6>
+              Photography
+            </h6>
+          </div>
+        </div>
+        <div class="box arrow-end arrow_bg">
+          <div class="img-box">
+            <img src="images/d-4.png" alt="">
+          </div>
+          <div class="detail-box">
+            <h6>
+              Typography
+            </h6>
+          </div>
+        </div>
+        <div class="box ">
+          <div class="img-box">
+            <img src="images/d-5.png" alt="">
+          </div>
+          <div class="detail-box">
+            <h6>
+              Coffee
+            </h6>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- end do section -->
+
+  <!-- who section -->
+
+  <section class="who_section ">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-5">
+          <div class="img-box">
+            <img src="images/icontol.png" alt="" style="margin-bottom: 20px; margin-left: 70px; height: 350px; width: 350px;">
+          </div>
+        </div>
+        <div class="col-md-7">
+          <div class="detail-box">
+            <div class="heading_container">
+              <h2>
+                WHO I AM?
+              </h2>
+            </div>
+            <p>
+              I'm raffly herdiansyah, or my artist name is “Vermilion”, I'm a high school graduate with a major in programming, I am currently pursuing a degree in "Information systems" at a University, and I have considerable experience in Technology, Software, and Hardware. As for my work experience, I have over two years of experience across various fields. In my free time, I enjoy Developing or Creating things I’ve never tried before—things that are definitely useful. I’m very eager to join any "Technology Industry" to grow and help advance "Technology Worldwide", especially in Indonesia.
+            </p>
+            <div>
+              <a href="">
+                Read More
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- end who section -->
+
+   <!-- current career section -->
+  <section class="home-career-section" id="my-career-home">
+  <div class="container">
+    <div class="heading_container">
+      <h2>Current CAREER</h2>
+      <p>My professional experience and current career focus.</p>
+    </div>
+    <article class="home-career-card">
+      <div class="home-career-icon" aria-label="UI/UX Design icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 9h4M7 12h7M16 8l2 2-2 2"/></svg>
+      </div>
+      <div>
+        <span class="home-career-status">Current Career Focus</span>
+        <h3>UI/UX Designer PT.KAI Record Center</h3>
+        <div class="home-career-meta">UI/UX Design · Product Design · Continuous Learning</div>
+        <p>Saat ini sedang mengembangkan dan merancang ulang pengalaman dan antarmuka pengguna untuk Website Rail Document System (RDS) di PT. KAI Record Center, Saya Menjadi Freelancer disana Selama 1 Bulan, dari Tanggal 30 November 2026 sampai 30 Desember 2026.</p>
+        <div class="home-career-tags"><span>UI Design</span><span>UX Research</span><span>Wireframing</span><span>Prototyping</span><span>Figma</span></div>
+        <a class="home-career-link" href="my-career.html">Lihat Pengalaman Kerja &nbsp; →</a>
+      </div>
+    </article>
+  </div>
+</section>
+  <!-- end current career section -->
+
+
+  <!-- work section -->
+  <section class="work_section layout_padding">
+    <div class="container">
+      <div class="heading_container">
+        <h2>
+          CREATIVE WORKS
+        </h2>
+        <p>
+          I also have over 6 months of experience in graphic design—I took a course and have 5 months of work experience in this field. Here are some samples I created when I first started learning.
+        </p>
+      </div>
+
+      <!-- <div class="work_container layout_padding2">
+        <div class="">
+          <img src="images/TakinaChisato.png" alt="">
+        </div>
+        <div class="">
+          <img src="images/magazine3.png" alt="">
+
+        </div>
+        <div class="">
+          <img src="images/VIEW.png" alt="">
+
+        </div>
+        <div class="">
+          <img src="images/GFX SR (RHCP).png" alt="">
+
+        </div> -->
+
+
+        <div class="work_container layout_padding2"
+            style="display: grid;
+                    grid-template-columns: repeat(2, minmax(0, 1fr));
+                    gap: 20px;
+                    max-width: 900px;
+                    margin: 0 auto;
+                    padding: 20px;">
+
+            <div style="width: 100%; overflow: hidden; border-radius: 10px;">
+                <img src="images/TakinaChisato.png"
+                    alt=""
+                    style="width: 100%;
+                            aspect-ratio: 3 / 4;
+                            object-fit: cover;
+                            display: block;">
+            </div>
+
+            <div style="width: 100%; overflow: hidden; border-radius: 10px;">
+                <img src="images/magazine3.png"
+                    alt=""
+                    style="width: 100%;
+                            aspect-ratio: 3 / 4;
+                            object-fit: cover;
+                            display: block;">
+            </div>
+
+            <div style="width: 100%; overflow: hidden; border-radius: 10px;">
+                <img src="images/VIEW.png"
+                    alt=""
+                    style="width: 100%;
+                            aspect-ratio: 3 / 4;
+                            object-fit: cover;
+                            display: block;">
+            </div>
+
+            <div style="width: 100%; overflow: hidden; border-radius: 10px;">
+                <img src="images/GFX SR (RHCP).png"
+                    alt=""
+                    style="width: 100%;
+                            aspect-ratio: 3 / 4;
+                            object-fit: cover;
+                            display: block;">
+            </div>
+
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- end work section -->
+
+  <!-- client section -->
+  <section class="client_section">
+    <div class="container">
+      <div class="heading_container">
+        <h2>
+          QUOTE BY FAVORITE ANIME
+        </h2>
+      </div>
+      <div class="carousel-wrap ">
+        <div class="owl-carousel">
+          <div class="item">
+            <div class="box">
+              <div class="img-box">
+                <img src="images/luffy.jpeg" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Monkey D. Luffy <br>
+                  <span>
+                    One Piece
+                  </span>
+                </h5>
+                <img src="images/quote.png" alt="">
+                <p>
+                  "If you don't take risks, you can't create a future"
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="item">
+            <div class="box">
+              <div class="img-box">
+                <img src="images/misato.jpeg" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Katsuragi Misato <br>
+                  <span>
+                    Neon Genesis Evangelion
+                  </span>
+                </h5>
+                <img src="images/quote.png" alt="">
+                <p>
+                  "Sometimes you need a little wishful thinking to keep on living"
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="item">
+            <div class="box">
+              <div class="img-box">
+                <img src="images/satoru.jpeg" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Gojo Satoru <br>
+                  <span>
+                    Jujutsu Kaisen
+                  </span>
+                </h5>
+                <img src="images/quote.png" alt="">
+                <p>
+                  "Searching for someone to blame is such a pain"
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="item">
+            <div class="box">
+              <div class="img-box">
+                <img src="images/shun.jpeg" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Kazama Shun <br>
+                  <span>
+                    From Up On Puppy Hill
+                  </span>
+                </h5>
+                <img src="images/quote.png" alt="">
+                <p>
+                  "There’s No Future for People Who Worship the Future"
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="item">
+            <div class="box">
+              <div class="img-box">
+                <img src="images/eren.jpeg" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Eren Yeager <br>
+                  <span>
+                    Attack On Titan
+                  </span>
+                </h5>
+                <img src="images/quote.png" alt="">
+                <p>
+                  "No Matter How Messed Up Things Get"
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="item">
+            <div class="box">
+              <div class="img-box">
+                <img src="images/nao.jpeg" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Nao Tomori <br>
+                  <span>
+                    Charlotte
+                  </span>
+                </h5>
+                <img src="images/quote.png" alt="">
+                <p>
+                  "The Scars You Can't See Are the Hardest to Heal."
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="item">
+            <div class="box">
+              <div class="img-box">
+                <img src="images/suzume.jpeg" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Suzume <br>
+                  <span>
+                    Suzume No Tojimari
+                  </span>
+                </h5>
+                <img src="images/quote.png" alt="">
+                <p>
+                  "The Night Might Seem Endless Right Now"
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- end client section -->
+
+  <!-- target section -->
+  <section class="target_section layout_padding2">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-3 col-sm-6">
+          <div class="detail-box">
+            <h2>
+              FAV DRINK
+            </h2>
+            <h5>
+              TEH KOTAK
+            </h5>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <div class="detail-box">
+            <h2>
+              FAV FOOD
+            </h2>
+            <h5>
+              MCDONALD'S
+            </h5>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <div class="detail-box">
+            <h2>
+              FAV COLOR
+            </h2>
+            <h5>
+              DARK GREY AND VERMILION
+            </h5>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <div class="detail-box">
+            <h2>
+              FAV MUSIC
+            </h2>
+            <h5>
+              METAL & EDM
+            </h5>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- end target section -->
+
+
+  <!-- contact section -->
+
+  <!-- <section class="contact_section layout_padding">
+    <div class="container">
+
+      <div class="heading_container">
+        <h2>
+          Request A Call Back
+        </h2>
+      </div>
+      <div class="">
+        <div class="">
+          <div class="row">
+            <div class="col-md-9 mx-auto">
+              <div class="contact-form">
+                <form action="">
+                  <div>
+                    <input type="text" placeholder="Full Name ">
+                  </div>
+                  <div>
+                    <input type="text" placeholder="Phone Number">
+                  </div>
+                  <div>
+                    <input type="email" placeholder="Email Address">
+                  </div>
+                  <div>
+                    <input type="text" placeholder="Message" class="input_message">
+                  </div>
+                  <div class="d-flex justify-content-center">
+                    <button type="submit" class="btn_on-hover">
+                      Send
+                    </button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="map_img-box">
+        <img src="images/map-img.png" alt="">
+      </div>
+    </div>
+  </section> -->
+
+
+  <!-- end contact section -->
+
+
+  <!-- info section -->
+  <section class="info_section ">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-3">
+          <div class="info_contact">
+            <h5>
+              About
+            </h5>
+            <div>
+              <div class="img-box">
+                <img src="images/location-white.png" width="18px" alt="">
+              </div>
+              <p>
+                Bandung
+              </p>
+            </div>
+            <div>
+              <div class="img-box">
+                <img src="images/telephone-white.png" width="12px" alt="">
+              </div>
+              <p>
+                +62 819 1673 1116
+              </p>
+            </div>
+            <div>
+              <div class="img-box">
+                <img src="images/envelope-white.png" width="18px" alt="">
+              </div>
+              <p>
+                vermiliondevice@gmail.com
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="info_info">
+            <h5>
+              Informations
+            </h5>
+            <p>
+              Contact me for Comission or other design, photography, and Web
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="info_insta">
+            <h5>
+              Team
+            </h5>
+            <div class="insta_container">
+              <div>
+                <a href="">
+                  <div class="insta-box b-1">
+                    <img src="images/icontol.png" style="width: 20px;">
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="info_form ">
+            <h5>
+              Newsletter
+            </h5>
+            <!-- <form action="">
+              <input type="email" placeholder="Enter your email">
+              <button>
+                Subscribe
+              </button>
+            </form> -->
+            <div class="social_box">
+              <a href="">
+                <img src="images/fb.png" alt="">
+              </a>
+              <a href="https://x.com/vermilionsama?t=Tz5TlzzPGZ6jAz2hEhTAEQ&s=08">
+                <img src="images/twitter.png" alt="">
+              </a>
+              <a href="https://www.linkedin.com/in/muhamad-raffly-herdiansyah-a606a7362?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">
+                <img src="images/linkedin.png" alt="">
+              </a>
+              <a href="">
+                <img src="images/youtube.png" alt="">
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- end info_section -->
+
+
+  <!-- footer section -->
+  <section class="container-fluid footer_section">
+    <p>
+      &copy; 2025 All Rights Reserved By
+      <a href="https://www.instagram.com/vermiliondsgn.ai/">Vermilion</a>
+    </p>
+  </section>
+  <!-- footer section -->
+
+  <script type="text/javascript" src="js/jquery-3.4.1.min.js"></script>
+  <script type="text/javascript" src="js/bootstrap.js"></script>
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js">
+  </script>
+  <!-- owl carousel script 
+    -->
+
+    
+  <script type="text/javascript">
+    $(".owl-carousel").owlCarousel({
+      loop: true,
+      margin: 0,
+      navText: [],
+      center: true,
+      autoplay: true,
+      autoplayHoverPause: true,
+      responsive: {
+        0: {
+          items: 1
+        },
+        1000: {
+          items: 3
+        }
+      }
+    });
+  </script>
+  <!-- end owl carousel script -->
+
+  <script>
+(()=>{
+ const root=document.getElementById("ver-calendar");if(!root)return;
+ const $=id=>document.getElementById(id),now=new Date();
+ const keyOf=d=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-");
+ const todayKey=keyOf(now);let viewDate=new Date(now.getFullYear(),now.getMonth(),1),selectedKey=todayKey;
+ const events=[
+  {date:"2026-12-12",kind:"Party",title:"HBD Ikhsan",time: "20:00 WIB"},
+  {date:"2026-12-18",kind:"Watch",title:"Avengers: Doomsday",time: "14:00 WIB"},
+  {date:"2026-12-24",kind:"Me Time",title:"Christmas Event",time: "13:00 WIB"},
+  {date:"2026-12-26",kind:"Party Time",title:"Barudak",time: "20:00 WIB"},
+  {date:"2026-12-31",kind:"Me Time",title:"New Year Event",time: "21:00 WIB"},
+  {date:"2027-01-01",kind:"Party",title:"HBD Ikhbar",time: "20:00 WIB"},
+  {date:"2026-02-02",kind:"Party",title:"HBD Raffa",time: "20:00 WIB"},
+  {date:"2026-02-11",kind:"Party",title:"HBD Doyok",time: "20:00 WIB"},
+  {date:"2026-02-31",kind:"Party",title:"New Desta",time: "20:00 WIB"},
+  {date:"2026-02-31",kind:"Party",title:"New Ujang",time: "20:00 WIB"},
+  {date:"2027-03-18",kind:"Party",title:"Happy Birthday Raffly"}
+ ];
+ const localDate=k=>{const [y,m,d]=k.split("-").map(Number);return new Date(y,m-1,d)};
+ const pretty=k=>new Intl.DateTimeFormat("id-ID",{weekday:"long",day:"numeric",month:"long",year:"numeric"}).format(localDate(k));
+ function season(m){
+  if([11,0,1].includes(m))return {id:"winter",icon:"❄",name:"Winter",title:"Quiet winter days",copy:"Cool blue tones, falling snow and a peaceful winter atmosphere.",art:"❄️ ✦ ❄️",bits:["❄","✧","❅"]};
+  if([2,3,4].includes(m))return {id:"spring",icon:"🌸",name:"Spring",title:"A gentle spring",copy:"Cherry blossoms, fresh leaves and soft pastel colors.",art:"🌸 ✿ 🌿",bits:["✿","🌸","❀"]};
+  if([5,6,7].includes(m))return {id:"summer",icon:"☀",name:"Summer",title:"Bright summer days",copy:"Warm sunshine, clear skies and a light golden atmosphere.",art:"☀️ ✧ 🌻",bits:["✦","☀","✧"]};
+  return {id:"fall",icon:"🍂",name:"Fall",title:"A slower autumn",copy:"Falling maple leaves, muted terracotta and a cozy atmosphere.",art:"🍁 🍂 ✧",bits:["🍂","🍁","✧"]};
+ }
+ function special(k){
+  if(k.endsWith("-12-25"))return {id:"christmas",icon:"🎄",name:"Christmas",title:"Merry Christmas",copy:"Evergreen details, soft red accents, snow and warm festive lights.",art:"🎄 ✦ 🎁",bits:["❄","✦","🎄"]};
+  if(k.endsWith("-12-31")||k.endsWith("-01-01"))return {id:"newyear",icon:"✨",name:"New Year",title:"A fresh beginning",copy:"Midnight blue, subtle sparkles and a little celebration.",art:"✦ ✨ ☆",bits:["✦","✨","☆"]};
+  return null;
+ }
+ function theme(k){
+  const s=season(localDate(k).getMonth()),sp=special(k),t=sp||s;
+  root.dataset.season=s.id;root.dataset.event=sp?sp.id:"";
+  $("vcal-decoration").textContent=t.icon;$("vcal-season-label").textContent=t.icon+" "+t.name+"";
+  $("vcal-theme-title").textContent=t.title;$("vcal-theme-copy").textContent=t.copy;$("vcal-season-art").textContent=t.art;
+  $("vcal-subtitle").textContent=sp?t.title+" — enjoy the occasion.":s.name+" in seasonal colors.";
+  $("vcal-atmosphere").innerHTML=Array.from({length:18},(_,i)=>`<span class="vcal-particle" style="left:${(i*37+7)%100}%;animation-delay:${(i%9)*-1.7}s;animation-duration:${9+(i%7)*2}s;font-size:${12+(i%4)*5}px">${t.bits[i%t.bits.length]}</span>`).join("");
+ }
+ function agenda(){
+  $("vcal-selected-date").textContent=pretty(selectedKey);
+  const list=events.filter(e=>e.date===selectedKey);
+  $("vcal-agenda").innerHTML=list.length?list.map(e=>`<div class="vcal-event"><span class="vcal-kind">${e.kind}</span><strong>${e.title}</strong><small>🕒 ${e.time || "Waktu belum ditentukan"}</small></div>`).join(""):'<div class="vcal-empty">Belum ada agenda pada tanggal ini. Nikmati hari yang tenang ✨</div>';
+ }
+ function render(){
+  const y=viewDate.getFullYear(),m=viewDate.getMonth(),offset=new Date(y,m,1).getDay(),count=new Date(y,m+1,0).getDate(),prevCount=new Date(y,m,0).getDate();
+  $("vcal-month-title").textContent=new Intl.DateTimeFormat("id-ID",{month:"long",year:"numeric"}).format(viewDate);
+  let out="";
+  for(let i=0;i<42;i++){
+   let d,dt,muted=false;if(i<offset){d=prevCount-offset+i+1;dt=new Date(y,m-1,d);muted=true}
+   else if(i>=offset+count){d=i-offset-count+1;dt=new Date(y,m+1,d);muted=true}
+   else{d=i-offset+1;dt=new Date(y,m,d)}
+   const k=keyOf(dt),has=events.some(e=>e.date===k);
+   out+=`<button type="button" class="vcal-day ${muted?"muted":""} ${k===todayKey?"today":""} ${k===selectedKey?"selected":""} ${has?"has-event":""}" data-date="${k}">${d}</button>`;
+  }
+  $("vcal-days").innerHTML=out;
+  $("vcal-days").querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{selectedKey=b.dataset.date;theme(selectedKey);render()}));
+  agenda();
+ }
+ $("vcal-prev").addEventListener("click",()=>{viewDate.setMonth(viewDate.getMonth()-1);selectedKey=keyOf(viewDate);theme(selectedKey);render()});
+ $("vcal-next").addEventListener("click",()=>{viewDate.setMonth(viewDate.getMonth()+1);selectedKey=keyOf(viewDate);theme(selectedKey);render()});
+ $("vcal-today").addEventListener("click",()=>{viewDate=new Date(now.getFullYear(),now.getMonth(),1);selectedKey=todayKey;theme(selectedKey);render()});
+ theme(todayKey);render();
+})();
+</script>
+
+</body>
+
+</html>
